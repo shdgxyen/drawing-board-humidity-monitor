@@ -1,0 +1,170 @@
+{
+  "input": "/Users/huyubo/Desktop/\u667a\u52c7/\u753b\u677f\u6e7f\u5ea6\u68c0\u6d4b/\u753b\u677f\u6e7f\u5ea6\u68c0\u6d4b\u4e0e\u667a\u80fd\u52a0\u70ed\u7cfb\u7edf\u6280\u672f\u62a5\u544a_\u5f85\u5ba1\u6838.docx",
+  "fonts_by_char_count": {
+    "Songti SC": 6232
+  },
+  "direct_run_formatting_runs": 415,
+  "direct_paragraph_formatting_paragraphs": 437,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 1,
+      "text": "\u753b\u677f\u6e7f\u5ea6\u68c0\u6d4b\u4e0e\u667a\u80fd\u52a0\u70ed\u7cfb\u7edf\u6280\u672f\u62a5\u544a",
+      "style": "Normal"
+    },
+    {
+      "para_index": 78,
+      "text": "\u529f\u80fd",
+      "style": "Normal"
+    },
+    {
+      "para_index": 79,
+      "text": "\u6280\u672f\u5b9e\u73b0",
+      "style": "Normal"
+    },
+    {
+      "para_index": 80,
+      "text": "\u9636\u6bb5\u72b6\u6001",
+      "style": "Normal"
+    },
+    {
+      "para_index": 99,
+      "text": "\u9636\u6bb5",
+      "style": "Normal"
+    },
+    {
+      "para_index": 100,
+      "text": "\u4e3b\u8981\u5904\u7406",
+      "style": "Normal"
+    },
+    {
+      "para_index": 101,
+      "text": "\u8f93\u51fa\u7ed3\u679c",
+      "style": "Normal"
+    },
+    {
+      "para_index": 123,
+      "text": "\u8bbe\u5907",
+      "style": "Normal"
+    },
+    {
+      "para_index": 124,
+      "text": "\u89c4\u683c\u6216\u63a5\u53e3",
+      "style": "Normal"
+    },
+    {
+      "para_index": 125,
+      "text": "\u4f5c\u7528",
+      "style": "Normal"
+    },
+    {
+      "para_index": 147,
+      "text": "\u7c7b\u522b",
+      "style": "Normal"
+    },
+    {
+      "para_index": 148,
+      "text": "\u9009\u578b",
+      "style": "Normal"
+    },
+    {
+      "para_index": 149,
+      "text": "\u7528\u9014",
+      "style": "Normal"
+    },
+    {
+      "para_index": 171,
+      "text": "\u6a21\u5757",
+      "style": "Normal"
+    },
+    {
+      "para_index": 172,
+      "text": "\u8f93\u5165",
+      "style": "Normal"
+    },
+    {
+      "para_index": 173,
+      "text": "\u8f93\u51fa",
+      "style": "Normal"
+    },
+    {
+      "para_index": 192,
+      "text": "\u9879\u76ee",
+      "style": "Normal"
+    },
+    {
+      "para_index": 193,
+      "text": "\u63a5\u53e3",
+      "style": "Normal"
+    },
+    {
+      "para_index": 194,
+      "text": "\u8fde\u63a5\u6216\u9a8c\u8bc1\u7ed3\u679c",
+      "style": "Normal"
+    },
+    {
+      "para_index": 213,
+      "text": "\u53c2\u6570",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "\u753b\u677f\u6e7f\u5ea6\u68c0\u6d4b\u4e0e\u667a\u80fd\u52a0\u70ed\u7cfb\u7edf\u6280\u672f\u62a5\u544a",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "text": "1 \u9879\u76ee\u6982\u8ff0",
+        "style": "Heading 1"
+      },
+      {
+        "para_index": 3,
+        "text": "\u672c\u9879\u76ee\u9762\u5411\u753b\u677f\u548c\u753b\u7eb8\u5728\u6f6e\u6e7f\u73af\u5883\u4e2d\u7684\u72b6\u6001\u76d1\u6d4b\u4e0e\u4e3b\u52a8\u5e72\u71e5\u9700\u6c42\uff0c\u6784\u5efa\u4e09\u7247\u533a\u57df\u72ec\u7acb\u68c0\u6d4b\u3001\u5355\u7247\u52a0\u70ed\u819c\u6267\u884c\u548c\u5c40\u57df\u7f51\u7f51\u9875\u76d1\u63a7\u7684\u4e00\u4f53\u5316\u6837\u673a\u3002\u7cfb\u7edf\u4ee5 XIAO ESP32C3 \u4e3a\u4e3b\u63a7\uff0c\u4e09\u8def\u7535\u5bb9\u5f0f\u6e7f\u5ea6\u4f20\u611f\u5668\u5206\u522b\u91c7\u96c6\u753b\u677f\u4e0d\u540c\u4f4d\u7f6e\u7684\u6a21\u62df\u91cf\uff0c\u7ecf\u6821\u51c6\u6362\u7b97\u548c\u6307\u6570\u6ed1\u52a8\u5e73\u5747",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "\u7cfb\u7edf\u5df2\u5b8c\u6210\u4e09\u8def\u5468\u671f\u91c7\u6837\u3001\u81ea\u52a8\u52a0\u70ed\u72b6\u6001\u673a\u3001AOD4184 \u6a21\u5757\u9a71\u52a8\u3001\u4e32\u53e3\u624b\u52a8\u8c03\u8bd5\u3001\u72ec\u7acb\u8d85\u65f6\u4fdd\u62a4\u3001\u73b0\u6709\u8def\u7531\u5668 STA \u63a5\u5165\u4ee5\u53ca\u53ea\u8bfb\u7f51\u9875\u72b6\u6001\u663e\u793a\u3002\u52a0\u70ed\u819c\u91c7\u7528\u91c7\u8d2d\u6e05\u5355\u4e2d\u7684 30 mm \u00d7 150 mm\u30015 V / 5 W \u5e26\u4fdd\u62a4\u578b\u53f7\uff1b\u7f51\u9875\u663e\u793a\u7684\u662f ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "\u88681 \u529f\u80fd\u76ee\u6807\u4e0e\u5b8c\u6210\u72b6\u6001",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "\u753b\u677f\u6e7f\u5ea6\u68c0\u6d4b\u4e0e\u667a\u80fd\u52a0\u70ed\u7cfb\u7edf\u6280\u672f\u62a5\u544a",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "1 \u9879\u76ee\u6982\u8ff0",
+        "style": "Heading 1"
+      },
+      {
+        "para_index": 3,
+        "run_text": "\u672c\u9879\u76ee\u9762\u5411\u753b\u677f\u548c\u753b\u7eb8\u5728\u6f6e\u6e7f\u73af\u5883\u4e2d\u7684\u72b6\u6001\u76d1\u6d4b\u4e0e\u4e3b\u52a8\u5e72\u71e5\u9700\u6c42\uff0c\u6784\u5efa\u4e09\u7247\u533a\u57df\u72ec\u7acb\u68c0\u6d4b\u3001\u5355\u7247\u52a0\u70ed\u819c\u6267\u884c\u548c\u5c40\u57df\u7f51\u7f51\u9875\u76d1\u63a7\u7684\u4e00\u4f53\u5316\u6837\u673a\u3002\u7cfb\u7edf\u4ee5 XIAO ESP32C3 \u4e3a",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "run_text": "\u7cfb\u7edf\u5df2\u5b8c\u6210\u4e09\u8def\u5468\u671f\u91c7\u6837\u3001\u81ea\u52a8\u52a0\u70ed\u72b6\u6001\u673a\u3001AOD4184 \u6a21\u5757\u9a71\u52a8\u3001\u4e32\u53e3\u624b\u52a8\u8c03\u8bd5\u3001\u72ec\u7acb\u8d85\u65f6\u4fdd\u62a4\u3001\u73b0\u6709\u8def\u7531\u5668 STA \u63a5\u5165\u4ee5\u53ca\u53ea\u8bfb\u7f51\u9875\u72b6\u6001\u663e\u793a\u3002\u52a0\u70ed\u819c\u91c7\u7528\u91c7\u8d2d\u6e05\u5355\u4e2d",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "\u88681 \u529f\u80fd\u76ee\u6807\u4e0e\u5b8c\u6210\u72b6\u6001",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}
